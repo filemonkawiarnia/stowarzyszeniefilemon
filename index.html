@@ -798,18 +798,6 @@ document.getElementById('contactForm').addEventListener('submit', function(e) {
 });
 </script>
 
-<script>
-/* Konkurs popup – pokazuje się raz na sesję */
-(function(){
-  var ov = document.getElementById('kpOverlay');
-  function close(){ ov.classList.remove('show'); }
-setTimeout(function(){ ov.classList.add('show'); }, 1500);  
-  document.getElementById('kpClose').addEventListener('click', close);
-  document.getElementById('kpLater').addEventListener('click', close);
-  document.getElementById('kpConfirm').addEventListener('click', close);
-  ov.addEventListener('click', function(e){ if(e.target === ov) close(); });
-  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') close(); });
-})();
-</script>
+
 </body>
 </html>
